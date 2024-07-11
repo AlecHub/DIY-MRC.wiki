@@ -20,7 +20,7 @@
 | [@STMicroelectronics](/../../../../STMicroelectronics) | STM32
 | [@NXP](/../../../../NXP) | iMX RT
 | [@96Boards](/../../../../96Boards) | 96Boards
-| [@beagleboards](/../../../../beagleboards) | BeagleBoards.org
+| [@beagleboard](/../../../../beagleboard) | BeagleBoard.org
 | [@VEX-Robotics](/../../../../VEX-Robotics) | VEX, VEX Robotics
 | [@Studica](/../../../../Studica) | Studica
 | [@AndyMark](/../../../../AndyMark) | Robits
