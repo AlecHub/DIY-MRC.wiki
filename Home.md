@@ -8,7 +8,7 @@ The "**MRC**" is a component of the “**Robot Control System (RCS)**” describ
 >  - **Mobile Robot Controller (MRC)** – Main robot controller capable of controlling motor controllers and other actuators and receiving sensor data inputs (I2C, SPI, CAN, Serial, USB, and analog/digital inputs) …
 >  - [...]
 
-The "**Community**" is a vast network of highly capable mentors and students both inside and outside _FIRST_.  Thousands of willing and capable mentors and students just within _FIRST_.
+The "**Community**" is a vast worldwide network of highly capable mentors and students both inside and outside _FIRST_<sup>®</sup>.  Thousands of willing and capable mentors and students just within _FIRST_.
 
 The _Community_ is a free and virtually unlimited resource pool of prerequisite expertise in every aspect of MRC design and quality assurance.
 # Executive Summary
@@ -33,9 +33,10 @@ A “**Platform**” is a Development Board (“**DevBoard**”), System on Modu
   - NXP iMX RT “Crossover” based _DevBoards_ and _SoMs_,
   - RPi CM4 _SoM_,
 * and _SBCs_ such as: 
-  - RPi, 
-  - RPi Zero,
-  - 96Boards compliant SBCs.
+  - RPi Zero, xPi Zero SBCs,
+  - Model B [Plus] SBCs,
+  - 96Boards SBCs,
+  - BeagleBoard.org SBCs.
 
 A wide variety of COTS _Platforms_ are available. For the purpose of the DIY-MRC, a _Platform_:
 * has a 32-bit processor or greater; dual-core or greater,
@@ -82,7 +83,7 @@ The high current switching circuitry of a Motor Driver or Motor Controller, and 
 ## Environmental Protections
 Analysis and mitigation of environmental threats (shock, electromagnetic noise, ESD, ...) presents yet another opportunity for students to acquire essential skills and to innovate.
 
-The COTS _Platforms_ can be plugged into a "**I/O Board**" (a "Carrier Board" or "Baseboard").  In the case of a _SBC_, the _I/O Board_ is a "shield" or "hat" or "mezzanine". 
+The COTS _Platforms_ can be plugged into a "**I/O Board**" (a "Carrier Board" or "Baseboard").  In the case of a _SBC_, the _I/O Board_ is a "shield", "hat", "mezzanine", or "cape". 
 
 An _I/O Board_ is a PCB.  PCB design is now mainstream in virtue of the many online PCB design and production services.
 
@@ -96,7 +97,7 @@ A _Team_ designed _I/O Board_ can have environmental protections such as:
 - Voltage regulators and noise filters.
 - Protective enclosures that provide:
   - electromagnetic shielding
-  - water proofing
+  - waterproofing
 
 _Teams_ perform an analysis of the type and level of protections needed for their particular application.  _Teams_ also perform an analysis of the type of connectors, wiring, and shielding necessary, and in consideration of the level of serviceability needed.
 
@@ -105,7 +106,7 @@ _Teams_ can scale environmental protections as needed.  Typically,
 - Medium level of protection may be needed for development bots and demo bots, and
 - High level of protection is needed for competition bots.
 
-_Teams_ can engineer their bot and then engineer their MRC to fit neatly within the physical confines of their bot and/or the physical confines of the proper placement of the components of the MRC for maximum protection or isolation.
+Connectors and environmental protections need not be present where not needed. Thus the DIY-MRC is a greener solution. 
 
 [**[Continued]**](environmental-protections)
 ## Agility
@@ -118,7 +119,7 @@ It is impossible for a commercially produced MRC to test for all climates, all e
 
 The DIY-MRC has the advantage that fixes and enhancements can be available in a matter of days or weeks instead of years.  Also, the _I/O Board_ can be fixed or enhanced without having to change the _Platform_, and the _Platform_ can be enhanced without having to change the _I/O Board_.
 
-Moreover, if there is a disruption in supply of any given _Platform_, _Teams_ can switch to another _Platform_.
+Moreover, if there is a disruption in supply of any given _Platform_, _Teams_ can source other _Platforms_.
 
 ## Quality and DEI
 A commercially produced MRC is likely to cost around $500 plus shipping and duties. Not all _Teams_ can afford a commercial MRC for the competition bot, plus additional commercial MRCs for each developer on the _Team_, and for each demo bot.
@@ -139,13 +140,13 @@ The _Community_ can develop several inexpensive turnkey MRC solutions for _Teams
 
 Also, the Control Hub, Expansion Hub, and roboRIO can continue to be options to cater to _Teams_ that desire the features provided by those devices.
 
-_Teams_ have hardware and coding options.  Likewise, _Teams_ have options for their competition controller:
+_Teams_ have structural and coding options for their competition bots.  Likewise, _Teams_ have options for their competition MRC:
 
 |  | Beginner | Intermediate | Advanced
 | -: | :-: | :-: | :-:
 | **Structure:** | **COTS Build System**<br>(REV, VEX, goBILDA,<br>Studica, Robits, ...) | &#x276e;&#x2796; **Hybrid** &#x2796;&#x276f;  | CAD/Print/CNC<br>the bot
 | **Coding:** | Blocks | Java, Python, Lua | C/C++
-| **Controller:** | **Turnkey**<br>(_Community_-MRC,<br>NI roboRIO, REV Hubs) | **DIY-MRC**<br>(Single-_Platform_) | **DIY-MRC-Network**<br>(Multi-_Platform_)
+| **MRC:** | **Turnkey**<br>(_Community_-MRC,<br>NI roboRIO, REV Hubs) | **DIY-MRC**<br>(Single-_Platform_) | **DIY-MRC-Network**<br>(Multi-_Platform_)
 
 
 # TurboHUB
@@ -154,14 +155,14 @@ The "**TurboHUB**" is a [Virtual Device](Architecture#virtual-device) that emula
 - all of the features of the underlying _Framework_ and _Platform(s)_ that are not available on the REV Expansion Hub, such as SPI, CAN Bus, DAC, MIPI, ..., and
 - the ability to distribute the processing of an _OpMode_ across several _Platforms_.
 
-The REV Expansion Hub protocol ("**EH-Protocol**") is found in the [Extracted-RC](/../../../OpenFTC/Extracted-RC) repo. 
-
 With the _TurboHUB_, _Teams_ can replace the REV Expansion Hub and/or the REV Control Hub with inexpensive COTS _Platforms_ and devices. _Teams_ can also use the _TurboHUB_ to replace the roboRIO on their FRC demo bots.
 
-Where the _Platform_ or _Framework_ has features that are not supported by the _EH-Protocol_, the _TurboHUB_ provides those features to the _OpMode_ via virtual I2C devices. 
+The REV Expansion Hub protocol ("**EH-Protocol**") is found in the [Extracted-RC](/../../../OpenFTC/Extracted-RC) repo. Where the _Platform_ or _Framework_ has features that are not supported by the _EH-Protocol_, the _TurboHUB_ provides those features to the _OpMode_ via virtual I2C devices. 
 
 > [!NOTE]
-> A virtual I2C device is not an actual I2C device. The virtual I2C device stub or proxy to a _Framework_ [Virtual Device](Architecture#virtual-device). There is no communication on a I2C bus. This technique allows the _OpMode_ to have access to _Platform_ and _Framework_ features without requiring any changes to be made to the FTC control system software, namely the FTC SDK, the Robot Controller App, and the Driver Station App.
+> A virtual I2C device is not an actual I2C device. The virtual I2C device stub or proxy to a _Framework_ [Virtual Device](Architecture#virtual-device). There is no communication on a I2C bus. 
+> 
+> This technique allows the _OpMode_ to have access to _Platform_ and _Framework_ features without requiring any changes to be made to the FTC control system software, namely the FTC SDK, the Robot Controller App, and the Driver Station App.
 
 Some examples of virtual I2C devices for _Platform_ or _Framework_ features not available on the REV Hubs:
 - `PlatformSPI`
