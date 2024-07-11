@@ -15,11 +15,12 @@
 | [@apple](/../../../../apple) | Mac
 | [@PlatformIO](/../../../../PlatformIO) | PlatformIO 
 | [@JetBrains](/../../../../JetBrains) | CLion
-| [@raspberrypi](/../../../../raspberrypi) | RP2040, RPi, RPi Zero, RPi CM4
+| [@raspberrypi](/../../../../raspberrypi) | RP2040, RPi, RPi Zero, RPi CM4, Model B [Plus]
 | [@espressif](/../../../../espressif) | ESP32
 | [@STMicroelectronics](/../../../../STMicroelectronics) | STM32
 | [@NXP](/../../../../NXP) | iMX RT
 | [@96Boards](/../../../../96Boards) | 96Boards
+| [@beagleboards](/../../../../beagleboards) | BeagleBoards.org
 | [@VEX-Robotics](/../../../../VEX-Robotics) | VEX, VEX Robotics
 | [@Studica](/../../../../Studica) | Studica
 | [@AndyMark](/../../../../AndyMark) | Robits
