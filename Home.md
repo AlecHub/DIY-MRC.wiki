@@ -160,7 +160,7 @@ With the _TurboHUB_, _Teams_ can replace the REV Expansion Hub and/or the REV Co
 The REV Expansion Hub protocol ("**EH-Protocol**") is found in the [Extracted-RC](/../../../OpenFTC/Extracted-RC) repo. Where the _Platform_ or _Framework_ has features that are not supported by the _EH-Protocol_, the _TurboHUB_ provides those features to the _OpMode_ via virtual I2C devices. 
 
 > [!NOTE]
-> A virtual I2C device is not an actual I2C device. The virtual I2C device stub or proxy to a _Framework_ [Virtual Device](Architecture#virtual-device). There is no communication on a I2C bus. 
+> A virtual I2C device is not an actual I2C device. The virtual I2C device is a stub or proxy to a _Framework_ [Virtual Device](Architecture#virtual-device). There is no communication on a I2C bus. 
 > 
 > This technique allows the _OpMode_ to have access to _Platform_ and _Framework_ features without requiring any changes to be made to the FTC control system software, namely the FTC SDK, the Robot Controller App, and the Driver Station App.
 
